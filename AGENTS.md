@@ -30,6 +30,10 @@ Never silently upgrade scope, enable services, download external binaries, or us
 Presentations: follow `docs/WORKFLOW-EXPLAINER-DECK.md` (P0–P9, including the misreading check at G0); the deliverable is a formal science-explainer PPT with seamless Morph camera transitions (not character animation); read `docs/PPTX-SEAMLESS-EXPLAINER.md`, `docs/PPTX-CINEMATIC-MORPH.md` and, for optional ambient loops, `docs/PPTX-LIVE-MOTION.md`; never claim Live2D equivalence for PowerPoint rigid 2D loops; PowerPoint playback (layer C) stays BLOCKED/NOT RUN until actually observed.
 Test statements must say whether checked in CI, locally, or not run.
 
+## Social-video route (separate, explicitly authorized lane)
+
+For Reels/Shorts, interview edits, native timeline handoff, source-traced data graphics and social-video QA, read [social-video-production](.agents/skills/social-video-production/SKILL.md) and [social-video integration playbook](docs/SOCIAL-VIDEO-AGENT-WORKFLOW.md) after the common G0–G5 gates. The offline planner in `scripts/social_video_route.py` only proposes pinned upstream candidates; it does not install software, execute external providers, grant data transfer, replace the native deliverable, or approve a render. This route is RESEARCH until the actual toolchain and G2/G3 sample are proven. Do not modify the existing BROKE TRIO 16:9/24fps lane, Canva/PPTX requirements or an approved individual production contract; any different format must be explicitly defined for its own lane. No private footage or identifiable information in public Git/CI.
+
 ## Governance and source-of-truth precedence
 
 - Review [`docs/GOVERNANCE-STATUS.md`](docs/GOVERNANCE-STATUS.md) for the *current* production lane and historical alternatives. This inventory is dated, not a real-time source of PR/CI status.
