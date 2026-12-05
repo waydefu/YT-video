@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-05",
+  "status": "REFERENCE_CANDIDATES_ONLY",
+  "providers": [
+    {
+      "id": "hermes-profile",
+      "repository": "takiw3/hermes-video-editor-agent",
+      "revision": "21a5ebc3c1a9fcd99a1a2283a473d847212276d7",
+      "reviewed_readme_blob": "1f51e44b0f402e1e1f74e5e83ac5eb0414600261",
+      "source": "https://github.com/takiw3/hermes-video-editor-agent/blob/21a5ebc3c1a9fcd99a1a2283a473d847212276d7/README.md",
+      "license": "MIT",
+      "license_blob": "9b646aa6bbf9752f7d5406a4f8cb4d3a63b213b8",
+      "license_source": "https://github.com/takiw3/hermes-video-editor-agent/blob/21a5ebc3c1a9fcd99a1a2283a473d847212276d7/LICENSE",
+      "kind": "reference",
+      "capabilities": [
+        "routing",
+        "reference-analysis",
+        "paper-edit"
+      ],
+      "limits": "隔離 Profile 參考；不替換現役 Hermes、不匯入記憶或憑證；作者明列無 Premiere/Resolve 工程輸出。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "resolve-edit-kit",
+      "repository": "Simbastack-hq/resolve-edit-kit",
+      "revision": "502c0754641ce0e53f0f527cfe19c91c2bc9fe11",
+      "reviewed_readme_blob": "6790291b636ebe320b7e15c69637df8d70db8cd5",
+      "source": "https://github.com/Simbastack-hq/resolve-edit-kit/blob/502c0754641ce0e53f0f527cfe19c91c2bc9fe11/README.md",
+      "license": "MIT",
+      "license_blob": "4cafccf6095a5ea6d329b880efc85a464c18df3a",
+      "license_source": "https://github.com/Simbastack-hq/resolve-edit-kit/blob/502c0754641ce0e53f0f527cfe19c91c2bc9fe11/LICENSE",
+      "kind": "adapter",
+      "capabilities": [
+        "native-resolve",
+        "paper-edit",
+        "audio",
+        "qa"
+      ],
+      "limits": "需 Resolve Studio 21.1+、本地 API；英語/29.97 實測不外推；部分 Apple Vision 實作僅 macOS。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "timeline-copilot",
+      "repository": "ludmila-omlopes/video-timeline-copilot",
+      "revision": "4b218ac0f2dd2ce6d1642cedd407176bf0c409c0",
+      "reviewed_readme_blob": "ec4b5d52226a10acba9461082e55bab87117394a",
+      "source": "https://github.com/ludmila-omlopes/video-timeline-copilot/blob/4b218ac0f2dd2ce6d1642cedd407176bf0c409c0/README.md",
+      "license": "MIT",
+      "license_blob": "b2345f8d15165ff35a5aaf8399c4640487b5e7d8",
+      "license_source": "https://github.com/ludmila-omlopes/video-timeline-copilot/blob/4b218ac0f2dd2ce6d1642cedd407176bf0c409c0/LICENSE",
+      "kind": "adapter",
+      "capabilities": [
+        "paper-edit",
+        "timeline-xml",
+        "transcript",
+        "subtitles"
+      ],
+      "limits": "先驗 FCPXML/FCP7 XML 匯入與 timebase；不假設完整效果可交換。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "hyperframes",
+      "repository": "heygen-com/hyperframes",
+      "revision": "5690275da1d70cf90d46f38da7194eeea0d0c86a",
+      "reviewed_readme_blob": "77016d98e924d47eb1e34e2faf75b25647da8d4c",
+      "source": "https://github.com/heygen-com/hyperframes/blob/5690275da1d70cf90d46f38da7194eeea0d0c86a/README.md",
+      "license": "Apache-2.0",
+      "license_blob": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+      "license_source": "https://github.com/heygen-com/hyperframes/blob/5690275da1d70cf90d46f38da7194eeea0d0c86a/LICENSE",
+      "kind": "engine",
+      "capabilities": [
+        "code-project",
+        "motion-overlay",
+        "mp4"
+      ],
+      "limits": "本地 CLI 按實際版本測 Node/Chromium/FFmpeg；不是 NLE 原生工程；不啟用雲端模型或 reverse-any-video 複製他人素材。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "remotion",
+      "repository": "remotion-dev/skills",
+      "revision": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "reviewed_readme_blob": "b3196a294e07e19f4355a1f1ba8e2d192df00a25",
+      "source": "https://github.com/remotion-dev/skills/blob/10b5cd071dbddba63e0cf14f651a0dea529eae53/README.md",
+      "license": "UNVERIFIED",
+      "license_blob": null,
+      "license_source": null,
+      "kind": "engine",
+      "capabilities": [
+        "code-project",
+        "motion-overlay",
+        "mp4"
+      ],
+      "limits": "僅參考；未取得此技能倉獨立 LICENSE；Remotion 執行引擎商用授權與版本另外審查。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "video-editing",
+      "repository": "gitethanwoo/video-editing",
+      "revision": "8b633c2d698410e523f95335aa6433766264cc7f",
+      "reviewed_readme_blob": "59ad473dbefb1edfa768750c9c87ecf8f17569b0",
+      "source": "https://github.com/gitethanwoo/video-editing/blob/8b633c2d698410e523f95335aa6433766264cc7f/README.md",
+      "license": "MIT",
+      "license_blob": "9deeef028bd20d3736cfa2f62c63f196835b93a9",
+      "license_source": "https://github.com/gitethanwoo/video-editing/blob/8b633c2d698410e523f95335aa6433766264cc7f/LICENSE",
+      "kind": "adapter",
+      "capabilities": [
+        "reference-analysis",
+        "broll-planning",
+        "qa"
+      ],
+      "limits": "可採用 analyze-video-editing / find-broll / video-editing 方法；停用外部資料下載、Gemini、ElevenLabs 等未核准路徑。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "motion-production",
+      "repository": "unclejobs-ai/motion-video-skill",
+      "revision": "e26b9d48248786170656bf6e6c54e37a9dd23657",
+      "reviewed_readme_blob": "68b0021f28e58393e133b19f2f54982635d7f184",
+      "source": "https://github.com/unclejobs-ai/motion-video-skill/blob/e26b9d48248786170656bf6e6c54e37a9dd23657/README.md",
+      "license": "MIT",
+      "license_blob": "e9c2388bc6399fb1d6fb8badab1d5bad4863b64d",
+      "license_source": "https://github.com/unclejobs-ai/motion-video-skill/blob/e26b9d48248786170656bf6e6c54e37a9dd23657/LICENSE",
+      "kind": "reference",
+      "capabilities": [
+        "gates",
+        "motion-planning"
+      ],
+      "limits": "七階段門檻作 G0–G5 參考；不套用其固定時長、BPM、LUFS、TTS 或素材生成。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "iart-motion",
+      "repository": "iart-ai/motion-skills",
+      "revision": "e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f",
+      "reviewed_readme_blob": "eb4179796a45778e4d21369bd75718b05ced47e2",
+      "source": "https://github.com/iart-ai/motion-skills/blob/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f/README.md",
+      "license": "MIT",
+      "license_blob": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+      "license_source": "https://github.com/iart-ai/motion-skills/blob/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f/LICENSE",
+      "kind": "reference",
+      "capabilities": [
+        "motion-planning"
+      ],
+      "limits": "技能索引；子 pack 各自審核版本與權利，勿整包載入。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "gsap-skills",
+      "repository": "greensock/gsap-skills",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "reviewed_readme_blob": "5b7def98e5c1ad79d49c01d133f9370ebd65a2c5",
+      "source": "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/README.md",
+      "license": "MIT",
+      "license_blob": "fa2fe218371ee47b741db9d0fa7cf17cddc03eb8",
+      "license_source": "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/LICENSE",
+      "kind": "reference",
+      "capabilities": [
+        "motion-planning",
+        "motion-overlay"
+      ],
+      "limits": "僅在選 GSAP 實作時載入 core/timeline；檢查實際套件與功能授權，使用單一確定性影片時鐘。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "lottiefiles-motion",
+      "repository": "LottieFiles/motion-design-skill",
+      "revision": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "reviewed_readme_blob": "271b6b70905884e3faa3c3871b13bcd997b982d4",
+      "source": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md",
+      "license": "MIT",
+      "license_blob": "cf29711a87aa93532c1253aa71c8c9815938abe2",
+      "license_source": "https://github.com/LottieFiles/motion-design-skill/blob/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/LICENSE",
+      "kind": "reference",
+      "capabilities": [
+        "motion-planning"
+      ],
+      "limits": "多為 UI 動態原理；不硬套時間表；不配置 Creator MCP 或傳輸私有資料。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "talking-head-broll",
+      "repository": "iart-ai/b-roll-skills",
+      "revision": "bcd56742a8a99edaa699a6f7bc5a45922a8ec567",
+      "reviewed_readme_blob": "ebba11f0c4d33c12323fcdc36a715e871db520cd",
+      "source": "https://github.com/iart-ai/b-roll-skills/blob/bcd56742a8a99edaa699a6f7bc5a45922a8ec567/README.md",
+      "license": "MIT",
+      "license_blob": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+      "license_source": "https://github.com/iart-ai/b-roll-skills/blob/bcd56742a8a99edaa699a6f7bc5a45922a8ec567/LICENSE",
+      "kind": "adapter",
+      "capabilities": [
+        "broll-planning",
+        "motion-overlay"
+      ],
+      "limits": "原聲保留、依語意放圖層；覆寫固定切換頻率；不走 ElevenLabs 雲端備援。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    },
+    {
+      "id": "data-animation",
+      "repository": "iart-ai/data-animation-skills",
+      "revision": "6570c0c4fbc9daa8d7ac1f1163a890352344206b",
+      "reviewed_readme_blob": "824b2e9f96b7dfd6e802c72227ec83eefe9ea4a2",
+      "source": "https://github.com/iart-ai/data-animation-skills/blob/6570c0c4fbc9daa8d7ac1f1163a890352344206b/README.md",
+      "license": "MIT",
+      "license_blob": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+      "license_source": "https://github.com/iart-ai/data-animation-skills/blob/6570c0c4fbc9daa8d7ac1f1163a890352344206b/LICENSE",
+      "kind": "adapter",
+      "capabilities": [
+        "data-card",
+        "motion-overlay"
+      ],
+      "limits": "挑 animated-infographic 等；醫療/可核驗資料禁止數字插值、計數動畫推算及自填缺值；原圖逐欄核對。",
+      "installation": "NOT_INSTALLED",
+      "runtime_verification": "NOT_RUN"
+    }
+  ]
+}

@@ -20,6 +20,12 @@
 | Living Scene 2D 循環工具 | SPIKE：技術能力研究，不等同 Live2D，也不是 Anatomy 正式作品 |
 | Blender V3 程序化石像 | 歷史 blockout；**石裂／碎石方案已不符合現行要求** |
 
+### 選用：社群訪談／短影片 Agent 工作流
+
+[整合操作入口](docs/SOCIAL-VIDEO-AGENT-WORKFLOW.md)｜[專案技能](.agents/skills/social-video-production/SKILL.md)｜[固定版本候選工具](config/social-video-toolchain.json)
+
+**RESEARCH / routing prototype**：原聲剪輯、NLE 原生或 XML 交接、程式化動態圖層、素材與資料核對、G0–G5 驗收。離線路由器可輸出有來源與阻擋的候選方案；外部工具安裝、原生實播、畫質及裝置體驗未驗。與現有 Blender／PPTX／Canva 製作線分開，未更改原始個案文件或既有規格。
+
 ### 治理與目前規格
 
 - [專案治理與分支／CI 盤點](docs/GOVERNANCE-STATUS.md)：現行／歷史入口、手動 GitHub `main` 保護步驟與仍待實播項目。
